@@ -1,4 +1,4 @@
-````# Table of Contents
+# Table of Contents
 1. [Title 1](#-title)
 2. [Introduction](#-introduction)
 3. [Chapter 1](#-chapter-one)
