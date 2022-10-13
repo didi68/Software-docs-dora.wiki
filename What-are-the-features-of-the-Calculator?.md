@@ -24,6 +24,7 @@ The Calculator app can be used to sum up, divide, multiply and subtract numbers.
 ### Example
 
 | Column 1 | Column 2 | Column 3 |
-Oh | my | God
-| Column 2 | Column 7 | Column 4 |
+--- | --- | ---
+| Oh | my | God |
 sugar | cup | hen
+can | you | sing
