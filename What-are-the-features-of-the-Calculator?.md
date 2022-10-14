@@ -3,7 +3,7 @@
 2. [Introduction](#-introduction)
 3. [Chapter 1](#-chapter-one)
 
-### Summary
+### [Summary](#-summary)
 
 Here, you will find the details of the Calculator.
 
